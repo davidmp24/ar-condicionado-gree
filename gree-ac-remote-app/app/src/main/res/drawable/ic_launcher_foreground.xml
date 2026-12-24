@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- IR signal waves (Fluent rounded arcs) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M43,35 C49,29 59,29 65,35"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FF60CDFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M37,29 C46.5,20 61.5,20 71,29"
+        android:strokeWidth="2.6"
+        android:strokeColor="#9960CDFF"
+        android:strokeLineCap="round" />
+
+    <!-- AC unit body (Fluent 8dp-style rounded rectangle) -->
+    <path
+        android:fillColor="#FF2C2C2C"
+        android:pathData="M30,44 L78,44 C81.3,44 84,46.7 84,50 L84,68 C84,71.3 81.3,74 78,74 L30,74 C26.7,74 24,71.3 24,68 L24,50 C24,46.7 26.7,44 30,44 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FF60CDFF" />
+
+    <!-- Vents & status LED -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M32,64 L76,64"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FF60CDFF"
+        android:pathData="M73,51 a2.5,2.5 0 1,0 0,5 a2.5,2.5 0 1,0 0,-5 z" />
+
+    <!-- Cool airflow lines -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M42,80 C42,83 39,85 39,88"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF60CDFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,80 C54,83 54,85 54,88"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF60CDFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M66,80 C66,83 69,85 69,88"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF60CDFF"
+        android:strokeLineCap="round" />
+</vector>

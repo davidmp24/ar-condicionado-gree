@@ -1,0 +1,22 @@
+# Secrets, Keystores & Local Environment (NEVER COMMIT)
+**/keystore.properties
+**/*.jks
+**/*.keystore
+**/local.properties
+
+# Gradle & Android Build Outputs
+**/.gradle/
+**/build/
+**/app/build/
+
+# IDE & OS Files
+**/.idea/
+**/*.iml
+.DS_Store
+Thumbs.db
+
+# Old Debug APK (keep only the signed Release APK in root)
+GreeACRemote-RedmiNote13Pro.apk
+
+# Internal research notes (keep local only)
+relatorio-gree.MD

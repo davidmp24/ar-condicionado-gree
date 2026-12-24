@@ -1,0 +1,17 @@
+# Local configuration & secrets
+local.properties
+keystore.properties
+keystore/*.jks
+keystore/*.keystore
+
+# Build artifacts
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.DS_Store
